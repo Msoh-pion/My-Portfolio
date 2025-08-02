@@ -1,0 +1,90 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #ffffff;
+  color: #333;
+  padding: 20px;
+}
+
+
+header, section, footer {
+  margin-bottom: 40px;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+}
+
+section h2 {
+  margin-bottom: 10px;
+  color: #004080;
+  padding-bottom: 5px;
+}
+
+.project {
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.profile-img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%; /* makes it a circle */
+  object-fit: cover;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cv-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #0066cc;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.cv-link:hover {
+  background-color: none;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+
+@media (max-width: 500px) {
+  body {
+    padding: 10px;
+  }
+  header h1 {
+    font-size: 1.5rem;
+  }
+}
