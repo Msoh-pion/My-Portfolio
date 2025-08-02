@@ -73,6 +73,12 @@ a:hover {
   background-color: none;
 }
 
+.interests ul {
+  list-style-type: circle;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
 footer {
   text-align: center;
   font-size: 0.9rem;
